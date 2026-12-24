@@ -11,8 +11,8 @@ import org.bukkit.command.CommandSender;
 import org.bukkit.entity.Player;
 
 import net.callbells.CallBells;
+import net.callbells.util.BuildRules;
 import net.callbells.util.RegistryUtil;
-import net.callbells.util.WorldGuardUtil;
 
 import com.sneakyutils.util.TextUtility;
 
@@ -43,8 +43,7 @@ public class CommandBellRegister extends Command {
 
 		Location bellLocation = player.getTargetBlockExact(5).getLocation();
 
-		if (!WorldGuardUtil.canBuildAtLocation(player, bellLocation)) {
-			player.sendMessage(TextUtility.INSTANCE.convertToComponent("&eThat is not your bell!"));
+		if (!BuildRules.registerBell(player, bellLocation)) {
 			return true;
 		}
 

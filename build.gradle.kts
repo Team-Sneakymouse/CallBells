@@ -25,22 +25,12 @@ repositories {
     mavenCentral()
     maven("https://repo.papermc.io/repository/maven-public/")
     maven("https://maven.sneakyrp.com/sneakymouse")
-    maven("https://maven.enginehub.org/repo/")
 }
 
 dependencies {
     compileOnly("io.papermc.paper:paper-api:1.21-R0.1-SNAPSHOT")
     compileOnly("io.github.team-sneakymouse:sneakyutils:2026.11.27-47a327edbcf1")
-    compileOnly("com.sk89q.worldedit:worldedit-bukkit:7.2.17") {
-        isTransitive = false
-    }
-    compileOnly("com.sk89q.worldedit:worldedit-core:7.2.17") {
-        isTransitive = false
-    }
-    compileOnly("com.sk89q.worldguard:worldguard-bukkit:7.0.9") {
-        isTransitive = false
-    }
-    compileOnly("com.sk89q.worldguard:worldguard-core:7.0.9") {
+    compileOnly("io.github.team-sneakymouse:sneakyplots:2026.12.24-509b5d5947b2") {
         isTransitive = false
     }
 }
