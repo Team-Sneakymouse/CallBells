@@ -12,11 +12,8 @@ dependencies:
       load: BEFORE
       required: true
       join-classpath: true
-    # Optional: its build rules decide who may register a bell (interact on callbells:bell).
+    # Optional: its build rules decide who may register a bell (interact on callbells:bell). Asked at each use, so in no order.
     SneakyPlots:
-      load: BEFORE
+      load: OMIT
       required: false
       join-classpath: true
-    PlaceholderAPI:
-      load: BEFORE
-      required: false
